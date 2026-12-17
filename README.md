@@ -29,16 +29,16 @@
 ## 🛠 Languages, Frameworks & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=python&logoColor=a855f7" height="40" alt="Python" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=html5&logoColor=a855f7" height="40" alt="HTML" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=css&logoColor=a855f7" height="40" alt="CSS" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=javascript&logoColor=a855f7" height="40" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=openjdk&logoColor=a855f7" height="40" alt="Java" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=cplusplus&logoColor=a855f7" height="40" alt="C++" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=lua&logoColor=a855f7" height="40" alt="Lua" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=godotengine&logoColor=a855f7" height="40" alt="Godot" />
-  <img src="https://custom-icon-badges.demolab.com/badge/-0d1117?style=for-the-badge&logo=vsc&logoColor=a855f7" height="40" alt="VS Code" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=github&logoColor=a855f7" height="40" alt="GitHub" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=python&logoColor=a855f7" height="54" alt="Python" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=html5&logoColor=a855f7" height="54" alt="HTML" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=css&logoColor=a855f7" height="54" alt="CSS" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=javascript&logoColor=a855f7" height="54" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=openjdk&logoColor=a855f7" height="54" alt="Java" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=cplusplus&logoColor=a855f7" height="54" alt="C++" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=lua&logoColor=a855f7" height="54" alt="Lua" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=godotengine&logoColor=a855f7" height="54" alt="Godot" />
+  <img src="https://custom-icon-badges.demolab.com/badge/-0d1117?style=for-the-badge&logo=vsc&logoColor=a855f7" height="54" alt="VS Code" />
+  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=github&logoColor=a855f7" height="54" alt="GitHub" />
 </p>
 
 ## ⁉️ Connections
