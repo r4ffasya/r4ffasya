@@ -1,0 +1,32 @@
+<svg viewBox="0 0 930 120" width="930" height="120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .kalimat {
+      font-size: 45px;
+      font-weight: bold;
+      fill: #822dd2;
+      text-anchor: middle;
+      dominant-baseline: central;
+      animation: gantiFont 4.5s steps(1, end) infinite;
+    }
+
+    @keyframes gantiFont {
+      0%     { font-family: 'Courier New', monospace; font-style: normal; }
+      6.25%  { font-family: Georgia, serif; font-style: italic; }
+      12.5%  { font-family: Impact, sans-serif; font-style: normal; }
+      18.75% { font-family: Consolas, 'Liberation Mono', monospace; font-style: normal; }
+      25%    { font-family: 'Times New Roman', serif; font-style: italic; }
+      31.25% { font-family: 'Trebuchet MS', sans-serif; font-style: normal; }
+      37.5%  { font-family: 'Brush Script MT', 'Segoe Script', cursive; font-style: normal; }
+      43.75% { font-family: 'Lucida Console', Monaco, monospace; font-style: italic; }
+      50%    { font-family: 'Arial Black', sans-serif; font-style: italic; }
+      56.25% { font-family: Garamond, serif; font-style: normal; }
+      62.5%  { font-family: Verdana, Geneva, sans-serif; font-style: normal; }
+      68.75% { font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif; font-style: italic; }
+      75%    { font-family: 'Palatino Linotype', 'Book Antiqua', serif; font-style: italic; }
+      81.25% { font-family: 'Segoe UI', Roboto, sans-serif; font-style: normal; }
+      87.5%  { font-family: Copperplate, 'Copperplate Gothic Light', fantasy; font-style: normal; }
+      93.75% { font-family: Tahoma, sans-serif; font-style: italic; }
+    }
+  </style>
+  <text x="50%" y="50%" class="kalimat">Web Dev &amp; CyberSec</text>
+</svg>
