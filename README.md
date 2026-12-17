@@ -29,17 +29,18 @@
 ## 🛠 Languages, Frameworks & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=python&logoColor=a855f7" height="54" alt="Python" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=html5&logoColor=a855f7" height="54" alt="HTML" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=css&logoColor=a855f7" height="54" alt="CSS" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=javascript&logoColor=a855f7" height="54" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=openjdk&logoColor=a855f7" height="54" alt="Java" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=cplusplus&logoColor=a855f7" height="54" alt="C++" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=lua&logoColor=a855f7" height="54" alt="Lua" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=godotengine&logoColor=a855f7" height="54" alt="Godot" />
-  <img src="https://custom-icon-badges.demolab.com/badge/-0d1117?style=for-the-badge&logo=vsc&logoColor=a855f7" height="54" alt="VS Code" />
-  <img src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=github&logoColor=a855f7" height="54" alt="GitHub" />
+  <img src="https://api.iconify.design/simple-icons/python.svg?color=%23a855f7" width="56" alt="Python" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/html5.svg?color=%23a855f7" width="56" alt="HTML" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/language-css3.svg?color=%23a855f7" width="56" alt="CSS" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/javascript.svg?color=%23a855f7" width="56" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/openjdk.svg?color=%23a855f7" width="56" alt="Java" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/cplusplus.svg?color=%23a855f7" width="56" alt="C++" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/lua.svg?color=%23a855f7" width="56" alt="Lua" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/godotengine.svg?color=%23a855f7" width="56" alt="Godot" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/microsoft-visual-studio-code.svg?color=%23a855f7" width="56" alt="VS Code" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/github.svg?color=%23a855f7" width="56" alt="GitHub" />
 </p>
+
 
 ## ⁉️ Connections
 
