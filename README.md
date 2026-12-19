@@ -38,8 +38,13 @@
   <img src="https://api.iconify.design/simple-icons/lua.svg?color=%23a855f7" width="56" alt="Lua" />&nbsp;&nbsp;
   <img src="https://api.iconify.design/simple-icons/godotengine.svg?color=%23a855f7" width="56" alt="Godot" />&nbsp;&nbsp;
   <img src="https://api.iconify.design/mdi/microsoft-visual-studio-code.svg?color=%23a855f7" width="56" alt="VS Code" />&nbsp;&nbsp;
-  <img src="https://api.iconify.design/simple-icons/github.svg?color=%23a855f7" width="56" alt="GitHub" />
+  <img src="https://api.iconify.design/simple-icons/github.svg?color=%23a855f7" width="56" alt="GitHub" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/anthropic.svg?color=%23a855f7" width="56" alt="Claude" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%23a855f7" width="56" alt="Gemini" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/openai.svg?color=%23a855f7" width="56" alt="ChatGPT" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/orbit.svg?color=%23a855f7" width="56" alt="Antigravity" />
 </p>
+
 
 
 ## ⁉️ Connections
